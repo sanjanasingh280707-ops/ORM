@@ -17,7 +17,7 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 cars
 
 # PROGRAM
-....
+```
 admin.py
 
 from django.contrib import admin
@@ -38,7 +38,7 @@ class Zomato(models.Model):
     price=models.IntegerField()
     Category=models.CharField(max_length=50)
     availability=models.BooleanField(default=True)
-....
+```
 
 
 # OUTPUT
